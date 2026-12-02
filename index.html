@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primary 1 English Exam Models - Mr / Ali Atef</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e6f2ff 0%,#f3ecff 100%);font-family:Arial,Helvetica,sans-serif;color:#000;font-weight:bold;font-size:26px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.badge{display:inline-block;border:3px solid #000;border-radius:14px;padding:8px 18px;font-size:26px}
+.b1{background:#bfe0ff}.b2{background:#ffc9e0}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.title{background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;text-align:center;font-size:44px;padding:18px;margin:10px 0;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.center{text-align:center}
+.name{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.name input{flex:1;min-width:240px;font-size:28px;font-weight:bold;padding:12px;border:3px solid #000;border-radius:12px;color:#000}
+.note{background:#d9ecff;border:3px solid #1f6fd1;border-radius:14px;padding:12px;font-size:24px}
+h2{color:#000;border:3px solid #000;margin:30px 0 12px;padding:12px 16px;font-size:30px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-radius:16px}
+h2 small{background:#fff;border:2px solid #000;border-radius:10px;padding:2px 12px;font-size:24px}
+.s1{background:#bfe0ff}.s2{background:#c4f0d8}.s3{background:#e2d4ff}.s4{background:#ffd2e4}
+.hdr{font-size:24px;color:#333;margin:0 0 6px}
+.c0{background:#e3f0ff!important;border-color:#1f6fd1!important}.c1{background:#e0f7ea!important;border-color:#1a9a5a!important}.c2{background:#efe6ff!important;border-color:#7a4fd6!important}.c3{background:#ffe3ee!important;border-color:#d6417f!important}.c4{background:#ffe9db!important;border-color:#e0661f!important}.c5{background:#dff6f6!important;border-color:#17a0a0!important}
+.ok-card{background:#d4f7dc!important;border-color:#0b7a28!important}.no-card{background:#ffe0e0!important;border-color:#c0001a!important}
+.q{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0}
+.q p{margin:0 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:block;padding:14px;border:3px solid #444;border-radius:14px;background:#f4f7ff;cursor:pointer;font-size:26px;font-weight:bold;color:#000;text-align:left;font-family:inherit}
+.opt:hover:not(:disabled){background:#d9e8ff}
+.opt.right{background:#b6f0c4;border-color:#0b7a28}
+.opt.wrongc{background:#ffc4c4;border-color:#c0001a}
+.opt:disabled{cursor:default;opacity:1;color:#000}
+.passage{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0;line-height:2.3}
+.wordbox{display:inline-block;border:3px solid #4a2fb0;background:#e6dcff;border-radius:12px;padding:8px 16px;margin:0 0 12px}
+.blank{width:210px;font-size:26px;font-weight:bold;padding:6px 10px;border:3px solid #4a2fb0;border-radius:10px;text-align:center;color:#000;font-family:inherit}
+.blank.ok{background:#b6f0c4;border-color:#0b7a28}.blank.no{background:#ffc4c4;border-color:#c0001a}
+.chk{font-size:24px;font-weight:bold;border:3px solid #0b5a8a;background:#1f8fd1;color:#fff;border-radius:10px;padding:4px 14px;cursor:pointer;font-family:inherit}
+.chk:disabled{background:#aaa;border-color:#777}
+.ans{color:#0b6a20}
+.fb{margin-top:8px;font-size:26px}
+.good{color:#0b7a28}.bad{color:#c0001a}
+.ok-card{border-color:#0b7a28!important;background:#eafaee!important}
+.no-card{border-color:#c0001a!important;background:#fff0f0!important}
+.tray{min-height:70px;border:3px dashed #7a4fd6;border-radius:14px;padding:8px;margin:8px 0;background:#f6f1ff}
+.chip{display:inline-block;font-size:26px;font-weight:bold;font-family:inherit;color:#000;background:#d9e8ff;border:3px solid #1f6fd1;border-radius:12px;padding:6px 14px;margin:4px;cursor:pointer}
+.chip.used{background:#ddd;border-color:#999;color:#999}
+.chip.put{background:#ffd2e4;border-color:#d6417f}
+.btn{font-family:inherit;font-size:28px;font-weight:bold;border:3px solid #173f87;border-radius:14px;padding:14px 28px;cursor:pointer;background:#2b6fe0;color:#fff}
+.btn.sm{font-size:24px;padding:8px 18px}
+.btn.gray{background:#666;border-color:#222}
+a.wa{display:block;text-align:center;background:#1a9a4a;color:#fff;font-size:28px;border-radius:14px;padding:16px;text-decoration:none;margin:12px 0;border:3px solid #0b5a28}
+#result{display:none;background:#fff;border:4px solid #000;border-radius:16px;padding:18px;margin:18px 0;text-align:center}
+#result .big{font-size:64px}
+.footer{margin:30px auto 10px;text-align:center;background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;font-size:34px;padding:14px;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.particle{position:fixed;pointer-events:none;z-index:9999;font-size:34px}
+#toast{position:fixed;left:50%;top:30%;transform:translate(-50%,-50%) scale(.6);z-index:10000;pointer-events:none;opacity:0;text-align:center;font-size:56px;padding:20px 40px;border-radius:30px;border:5px solid #000;color:#fff;max-width:92vw;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+#toast.good{background:linear-gradient(135deg,#17a34a,#1f6fd1)}
+#toast.bad{background:linear-gradient(135deg,#d6213a,#7a2fb0)}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+#toast.show{animation:pop 1.6s ease forwards}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.shake{animation:shake .3s ease 3}
+@media(max-width:700px){body{font-size:22px}.opts{grid-template-columns:1fr}.title{font-size:32px}.opt,.chip,.blank{font-size:22px}.blank{width:150px}#toast{font-size:38px}.badge{font-size:22px}h2{font-size:24px}}
+
+.pic{font-size:84px;text-align:center;line-height:1.1;cursor:pointer;border:4px solid transparent;border-radius:16px;padding:6px}
+.pic.sel{border-color:#d6417f;background:#ffe3ee}
+.pic.done{border-color:#0b7a28;background:#d4f7dc}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cell{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:12px;text-align:center;min-width:170px}
+.wordtag{font-size:32px;margin:6px 0}
+.tick,.cross{font-size:40px;border:4px solid #000;border-radius:14px;padding:4px 22px;cursor:pointer;font-family:inherit;font-weight:bold}
+.tick{background:#b6f0c4}.cross{background:#ffc4c4}
+.tick:disabled,.cross:disabled{opacity:.5}
+.num{width:110px;font-size:34px;font-weight:bold;text-align:center;border:4px solid #4a2fb0;border-radius:12px;padding:6px;font-family:inherit}
+.num.ok{background:#b6f0c4;border-color:#0b7a28}.num.no{background:#ffc4c4;border-color:#c0001a}
+.mw{font-size:40px;letter-spacing:3px}
+.objs{font-size:44px;line-height:1.3;word-break:break-all}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:20px 0}
+.mbtn{font-family:inherit;font-size:30px;font-weight:bold;color:#fff;border:4px solid #000;border-radius:18px;padding:22px 8px;cursor:pointer}
+.phone{display:inline-block;background:#fff;border:3px solid #000;border-radius:14px;padding:6px 16px;margin:6px;font-size:28px}
+.hint{font-size:22px;color:#333}
+@media(max-width:700px){.pic{font-size:64px}.wordtag{font-size:26px}.mw{font-size:30px}}
+</style></head><body><div class="wrap">
+<div class="title">⭐ Primary 1 English Exam ⭐<div style="font-size:30px">Mr / Ali Atef</div><div style="font-size:26px">📱 01557720775</div></div>
+<div id="home"><div class="note">Choose a model. There are 50 models, each is different. 🎉</div><div class="mgrid" id="mg"></div></div>
+<div id="exam" style="display:none">
+<button class="btn sm gray" id="back">⬅ All models</button>
+<div class="name"><label for="nm">My name:</label><input id="nm" placeholder="Write your name here"></div>
+<h2 class="s1"><span id="mt"></span><small>22 marks</small></h2>
+<h2 class="s2"><span>A. Match the picture with the correct word 🔗</span><small>3 marks</small></h2>
+<div class="hint">Tap a picture, then tap its word.</div>
+<div class="q c0"><div class="row" id="q1p"></div><div class="row" id="q1w" style="margin-top:12px"></div></div>
+<h2 class="s3"><span>B. Put ✔ if the word matches the picture, ✘ if it does not</span><small>3 marks</small></h2>
+<div class="q c1"><div class="row" id="q2"></div></div>
+<h2 class="s4"><span>C. Count and write the number 🔢</span><small>8 marks</small></h2>
+<div class="q c2"><div class="row" id="q3"></div></div>
+<h2 class="s1"><span>D. Write the missing letter 🔤</span><small>8 marks</small></h2>
+<div class="q c3"><div class="row" id="q4"></div></div>
+<button class="btn" id="fin" style="width:100%;margin:20px 0">Finish and see my score 🏆</button>
+<div id="result"></div>
+<div class="name"><label for="nm2">My name:</label><input id="nm2" placeholder="Write your name here"></div>
+</div>
+<div class="footer">Mr / Ali Atef<br><span style="font-size:26px">📱 01557720775</span></div>
+</div><div id="toast"></div>
+<script>
+var PHONE_WA="201557720775",PHONE_SHOW="01557720775";
+var V=[["tiger","🐯"],["tree","🌳"],["tomato","🍅"],["bag","🎒"],["book","📖"],["pencil","✏️"],["sun","☀️"],["star","⭐"],["spoon","🥄"],["snake","🐍"],["spider","🕷️"],["apple","🍎"],["ant","🐜"],["flower","🌸"],["butterfly","🦋"],["bird","🐦"],["pizza","🍕"],["panda","🐼"],["duck","🦆"],["horse","🐴"],["dog","🐶"],["elephant","🐘"],["carrot","🥕"],["cow","🐄"],["monkey","🐵"],["lion","🦁"],["turtle","🐢"],["fish","🐟"],["banana","🍌"],["egg","🥚"],["cat","🐱"],["house","🏠"],["hat","👒"],["grapes","🍇"],["orange","🍊"],["lemon","🍋"],["mango","🥭"],["owl","🦉"],["key","🔑"],["ice cream","🍦"],["bike","🚲"],["ball","⚽"],["car","🚗"],["cake","🍰"],["drum","🥁"],["guitar","🎸"],["rabbit","🐰"],["frog","🐸"],["fox","🦊"],["eyes","👀"],["ears","👂"],["nose","👃"],["mouth","👄"],["moon","🌙"],["umbrella","☂️"],["door","🚪"],["bee","🐝"],["chicken","🐔"],["giraffe","🦒"],["octopus","🐙"]];
+var C=[["🍎","apples"],["⭐","stars"],["🐦","birds"],["🌸","flowers"],["🐝","bees"],["🚗","cars"],["📖","books"],["🐱","cats"],["🦋","butterflies"],["🍌","bananas"],["🐟","fish"],["🎈","balloons"]];
+function rng(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuf(a,r){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var COL=["#1f6fd1","#1a9a5a","#7a4fd6","#d6417f","#e0661f","#17a0a0"];
+var mg=document.getElementById("mg");
+for(var i=1;i<=50;i++){(function(n){var b=document.createElement("button");b.className="mbtn";b.style.background=COL[n%6];b.textContent="Model "+n;b.onclick=function(){location.hash="m="+n};mg.appendChild(b)})(i)}
+function $(x){return document.getElementById(x)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var GOOD=["Great job! 🌟🎉","Well done! 🎈⭐","Super! 🥳","Excellent! 🏆","Yes! 🎊👏","Wow! 🌈"],BAD=["Noooo! 🙈","Oh no! 😱 Try again!","Noooo! 🐸","Oops! 🤪"];
+function toast(g){var t=$("toast");t.className="";void t.offsetWidth;t.textContent=(g?GOOD:BAD)[Math.floor(Math.random()*(g?GOOD:BAD).length)];t.className=(g?"good":"bad")+" show";
+ var em=g?["⭐","🎈","🎉","🌟","🎊","💖"]:["💥","😵","🙈","🤡","🐸"];
+ for(var i=0;i<(g?18:7);i++){(function(){var p=document.createElement("div");p.className="particle";p.textContent=em[Math.floor(Math.random()*em.length)];p.style.left=Math.random()*90+"vw";p.style.top="100vh";p.style.transition="all "+(1+Math.random())+"s ease-out";document.body.appendChild(p);setTimeout(function(){p.style.top=(10+Math.random()*50)+"vh";p.style.opacity="0"},30);setTimeout(function(){p.remove()},2300)})()}}
+var SC,TOT=22,WRONG,M;
+function build(n){
+ var r=rng(n*7919+13);SC=0;WRONG=[];
+ $("mt").textContent="Model "+n;$("result").style.display="none";$("result").innerHTML="";$("nm").value="";$("nm2").value="";
+ var pool=shuf(V,r),used=0;function take(k){var o=pool.slice(used,used+k);used+=k;return o}
+ // Q1 match
+ var w1=take(3),pics=shuf(w1,r),words=shuf(w1,r),sel=null,left=3,tried={};
+ var P=$("q1p"),W=$("q1w");P.innerHTML="";W.innerHTML="";
+ pics.forEach(function(v){var d=document.createElement("div");d.className="pic";d.textContent=v[1];d.onclick=function(){if(d.classList.contains("done"))return;Array.prototype.forEach.call(P.children,function(x){x.classList.remove("sel")});d.classList.add("sel");sel={v:v,d:d}};P.appendChild(d)});
+ words.forEach(function(v){var b=document.createElement("button");b.className="chip";b.style.fontSize="32px";b.textContent=v[0];b.onclick=function(){if(b.disabled)return;if(!sel){alert("Tap a picture first 👆");return}
+  var ok=sel.v[0]===v[0];
+  if(ok){b.disabled=true;b.classList.add("used");sel.d.classList.remove("sel");sel.d.classList.add("done");if(!tried[v[0]])SC++;left--;sel=null;toast(true)}
+  else{tried[sel.v[0]]=1;if(WRONG.indexOf("A: "+sel.v[0])<0)WRONG.push("A: "+sel.v[0]);sel.d.classList.add("shake");var dd=sel.d;setTimeout(function(){dd.classList.remove("shake")},900);toast(false)}};W.appendChild(b)});
+ // Q2 tick/cross
+ var q2=take(3),Q2=$("q2");Q2.innerHTML="";
+ q2.forEach(function(v,i){var match=r()<0.5,other=pool[used+i+3]||V[0];if(other[0]===v[0])other=V[5];var shown=match?v[0]:other[0];
+  var c=document.createElement("div");c.className="cell";c.innerHTML='<div class="pic" style="cursor:default">'+v[1]+'</div><div class="wordtag">'+esc(shown)+'</div><div><button class="tick">✔</button> <button class="cross">✘</button></div><div class="fb"></div>';
+  var bt=c.querySelector(".tick"),bc=c.querySelector(".cross"),fb=c.querySelector(".fb");
+  function ans(said){bt.disabled=bc.disabled=true;var ok=(said===match);if(ok){SC++;c.classList.add("ok-card");fb.innerHTML='<span class="good">Correct! 🎉</span>'}else{WRONG.push("B: "+v[0]+" / "+shown);c.classList.add("no-card","shake");fb.innerHTML='<span class="bad">Noooo! It was '+(match?"✔":"✘")+'</span>'}toast(ok)}
+  bt.onclick=function(){ans(true)};bc.onclick=function(){ans(false)};Q2.appendChild(c)});
+ // Q3 count
+ var cs=shuf(C,r).slice(0,4),ns=shuf([1,2,3,4,5,6,7,8,9,10],r).slice(0,4),Q3=$("q3");Q3.innerHTML="";
+ cs.forEach(function(c,i){var n2=ns[i],d=document.createElement("div");d.className="cell";d.style.minWidth="260px";d.innerHTML='<div class="objs">'+c[0].repeat(n2)+'</div><div class="wordtag">How many '+c[1]+'?</div><div><input class="num" inputmode="numeric" maxlength="2"> <button class="btn sm">Check ✔</button></div><div class="fb"></div>';
+  var inp=d.querySelector("input"),bt=d.querySelector("button"),fb=d.querySelector(".fb");
+  function chk(){if(inp.disabled||inp.value.trim()==="")return;inp.disabled=bt.disabled=true;var ok=parseInt(inp.value,10)===n2;if(ok){SC+=2;inp.classList.add("ok");d.classList.add("ok-card");fb.innerHTML='<span class="good">Correct! 🎉</span>'}else{WRONG.push("C: "+c[1]+" = "+n2);inp.classList.add("no");d.classList.add("no-card","shake");fb.innerHTML='<span class="bad">Noooo! The answer is '+n2+'</span>'}toast(ok)}
+  bt.onclick=chk;inp.onkeydown=function(e){if(e.key==="Enter")chk()};Q3.appendChild(d)});
+ // Q4 missing letter
+ var q4=take(4),Q4=$("q4");Q4.innerHTML="";
+ q4.forEach(function(v){var w=v[0],cand=[];for(var i=0;i<w.length;i++)if(w[i]!==" ")cand.push(i);var pos=r()<0.6?0:cand[Math.floor(r()*cand.length)],L=w[pos];
+  var shown=w.split("").map(function(ch,i){return i===pos?"_":ch}).join("");
+  var d=document.createElement("div");d.className="cell";d.innerHTML='<div class="pic" style="cursor:default">'+v[1]+'</div><div class="mw">'+esc(shown)+'</div><div><input class="num" maxlength="1" style="width:80px"> <button class="btn sm">Check ✔</button></div><div class="fb"></div>';
+  var inp=d.querySelector("input"),bt=d.querySelector("button"),fb=d.querySelector(".fb");
+  function chk(){if(inp.disabled||inp.value.trim()==="")return;inp.disabled=bt.disabled=true;var ok=inp.value.trim().toLowerCase()===L;if(ok){SC+=2;inp.classList.add("ok");d.classList.add("ok-card");fb.innerHTML='<span class="good">Correct! 🎉 '+esc(w)+'</span>'}else{WRONG.push("D: "+w);inp.classList.add("no");d.classList.add("no-card","shake");fb.innerHTML='<span class="bad">Noooo! The letter is "'+L+'" ('+esc(w)+')</span>'}toast(ok)}
+  bt.onclick=chk;inp.onkeydown=function(e){if(e.key==="Enter")chk()};Q4.appendChild(d)});
+ M=n}
+$("nm").oninput=function(){$("nm2").value=this.value};$("nm2").oninput=function(){$("nm").value=this.value};
+$("fin").onclick=function(){var name=$("nm").value.trim();if(!name){alert("Please write your name first ✍️");$("nm").focus();window.scrollTo(0,0);return}
+ var pct=Math.round(SC*100/TOT),ch=pct>=90?"Excellent! 🏆":pct>=70?"Very good! 🌟":pct>=50?"Good, keep trying! 💪":"Let us study more! 📚";
+ var msg="Primary 1 English - Model "+M+" - Name: "+name+" - Score: "+SC+" / "+TOT+" ("+pct+"%)";var r=$("result");r.style.display="block";
+ r.innerHTML="<div>"+esc(name)+"</div><div class=\"big\">"+SC+" / "+TOT+"</div><div>"+ch+"</div>"+(WRONG.length?'<p style="text-align:left">Mistakes ('+WRONG.length+'): '+esc(WRONG.join(" | "))+"</p>":"<p>No mistakes! 🌟</p>")+'<a class="wa" href="https://wa.me/'+PHONE_WA+"?text="+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Send my result to Mr Ali on WhatsApp</a>';
+ r.scrollIntoView({behavior:"smooth"});if(SC>=TOT*0.7)toast(true)};
+$("back").onclick=function(){location.hash=""};
+function route(){var m=/m=(\d+)/.exec(location.hash);var n=m?parseInt(m[1],10):0;if(n>=1&&n<=50){$("home").style.display="none";$("exam").style.display="block";build(n);window.scrollTo(0,0)}else{$("home").style.display="block";$("exam").style.display="none"}}
+window.onhashchange=route;route();
+</script></body></html>
